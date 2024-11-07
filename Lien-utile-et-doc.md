@@ -3,3 +3,5 @@ FIGMA: https://www.figma.com/design/DZTZZ9wwgdArAqAtv8lsGp/Atout-Réparation?nod
 TAILWIND CSS:  https://tailwindcss.com
 
 Symfony UX: https://ux.symfony.com
+
+FONT-AWSOME: https://fontawesome.com
